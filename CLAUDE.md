@@ -39,3 +39,7 @@ These are linked into `~/.claude/` via chezmoi (`home/private_dot_claude/`). Thi
 - **Do** keep `bin/` script-only; tools go in `~/.local/bin` / mise / brew
 - **Don't** commit secrets or API keys
 - **Don't** invent CLI docs — use `just --list`
+
+## Final report
+
+While you work, keep a list of the taste and design decisions you make that weren't in the prompt. End your final report with a section titled 'Decisions not in the prompt': a table with the columns decision, what was chosen, alternatives considered, and why. Leave out trivial ones. If there were none, write 'None'.

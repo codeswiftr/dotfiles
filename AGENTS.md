@@ -86,6 +86,10 @@ Edit files under the repo; apply with chezmoi. Do not hand-edit only the home-si
 - Explore with `rg`; avoid `git reset --hard` / force-push
 - No secrets in git — use `~/.env.local` / `~/.zshrc.local`
 
+## Final report
+
+While you work, keep a list of the taste and design decisions you make that weren't in the prompt. End your final report with a section titled 'Decisions not in the prompt': a table with the columns decision, what was chosen, alternatives considered, and why. Leave out trivial ones. If there were none, write 'None'.
+
 ## Optional fleet profile
 
 Forge/OpenClaw extras: `config/profiles/fleet/` — enable with
